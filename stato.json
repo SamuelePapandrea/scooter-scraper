@@ -2975,8 +2975,8 @@
  "errori": {
   "vinted": 0,
   "wallapop": 0,
-  "subito": 0,
-  "ebay": 33
+  "subito": 1,
+  "ebay": 34
  },
- "giro": 276
+ "giro": 277
 }
