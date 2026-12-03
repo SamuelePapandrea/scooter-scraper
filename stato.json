@@ -2512,7 +2512,8 @@
   "subito:670429854": 1796140882.899387,
   "wallapop:e65q4vlwrk6o": 1796187669.5985072,
   "wallapop:3zlmoggnknjx": 1796216478.8978426,
-  "wallapop:4z48dv3178jy": 1796234474.9460688
+  "wallapop:4z48dv3178jy": 1796234474.9460688,
+  "subito:670680592": 1796324492.6696994
  },
  "avviate": [
   "vinted|vhst 24|vhst 26|vhst 28",
@@ -2976,7 +2977,7 @@
   "vinted": 0,
   "wallapop": 0,
   "subito": 0,
-  "ebay": 47
+  "ebay": 0
  },
- "giro": 290
+ "giro": 291
 }
